@@ -1,2 +1,2 @@
 # ads.txt — AquaPez (ID real, 6 nov 2026)
-google.com, pub-7296411361391725, DIRECT, f08c47fec0942fa0
+google.com, pub-2814453361054712, DIRECT, f08c47fec0942fa0
